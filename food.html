@@ -1,232 +1,250 @@
 <!DOCTYPE html>
-<html>
+<html lang="en">
 <head>
 	<meta charset="utf-8">
 	<meta name="viewport" content="width=device-width, initial-scale=1">
 	<title>FOOD WEBSITE</title>
 
 	<link rel="stylesheet" type="text/css" href="food.css">
-	<link rel="stylesheet"href="https://unpkg.com/boxicons@latest/css/boxicons.min.css">
-  <link rel="preconnect" href="https://fonts.googleapis.com">
-  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Quicksand:wght@300;400;500;600;700&display=swap" rel="stylesheet">
-
+	<link rel="stylesheet" href="https://unpkg.com/boxicons@latest/css/boxicons.min.css">
+	<link rel="preconnect" href="https://fonts.googleapis.com">
+	<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+	<link href="https://fonts.googleapis.com/css2?family=Quicksand:wght@300;400;500;600;700&display=swap" rel="stylesheet">
 </head>
 <body>
 	<!----header---->
 	<header>
-		
 		<div class="bx bx-menu" id="menu-icon"></div>
 
 		<ul class="navbar">
+			<!-- Linked to real section IDs -->
 			<li><a href="#home">HOME</a></li>
-			<li><a href="#menu">MENU</a></li>
-			<li><a href="#platters">PLATTERS</a></li>
-			<li><a href="#specials">SPECIALS</a></li>
+			<li><a href="#about">MENU</a></li>
+			<li><a href="#services">PLATTERS</a></li>
+			<li><a href="#portfolia">SPECIALS</a></li>
 			<li><a href="#contact">CONTACT</a></li>
-
 		</ul>
 	</header>
+
 	<!---home--->
 	<section class="home" id="home">
 	  <div class="home-text">
 	  	<h4>Hello</h4>
 	  	<h1>Welcome to <br> Food<span>Tasters</span></h1>
 	  	<h3>Foodie's Delight</h3>
-	  	<a href="#" class="btn">ORDER</a>
-	  	
+	  	<a href="#contact" class="btn">ORDER</a>
 	  </div>
 	</section>
 
 	<!---about--->
 	<section class="about" id="about">
-	<div class="about-img">
-			<img src="D:\my work\food tasters.jpg" height="100%" width="100%">
+		<div class="about-img">
+			<!-- Put your image in /images/ and change name if needed -->
+			<img src="images/food tasters.jpg" alt="Food Tasters Restaurant">
 		</div>
 
 		<div class="about-text">
 			<h2>OUR RESTAURANT</h2>
-			<h4>Hi! food tasters welcomes you</h4>
-			<p>Hi, i am Lucky.
+			<h4>Hi! Food Tasters welcomes you</h4>
+			<p>
+				Hi, I am Lucky.<br><br>
+				Fill your plate at one of the best continental-style restaurants in Bangalore, located in the heart of the city. 
+				A jolly ambience, lively staff, and aromatic food waiting to be enjoyed. 
+				This is among the best places to eat in Narasaraopet.
+			</p>
 
-Fill your plate up at one of the best continental restaurants in Bangalore at this incredible restaurant located in the heart of the city. A jolly ambience, lively staff, and aromatic food waiting to be gorged upon await you at The Only Place. This is amongst the best places to eat in Narasaraopet.
-</p>
 			<div class="about-gri">
 				<div class="about-in">
-					<h5>1.Home</h5>
-					
+					<h5>1. Home</h5>
 				</div>
 
 				<div class="about-in">
-					<h5>2.About us</h5>
-					
+					<h5>2. About us</h5>
 				</div>
 
 				<div class="about-in">
-					<h5>3.Menu</h5>
-				
+					<h5>3. Menu</h5>
+				</div>
+
+				<div class="about-in">
+					<h5>4. Reservations</h5>
+				</div>
 			</div>
 
-			<div class="about-in">
-					<h5>4.Reservations</h5>
-			
+			<a href="#contact" class="btn">Contact Me</a>
 		</div>
-		<a href="#" class="btn">Contact Me</a>
-	</div>
-		
 	</section>
 
-	<!---services--->
+	<!---services / platters--->
 	<section class="services" id="services">
 		<div class="main-text">
 			<h2>SPECIALS</h2>
-			<h4>TASTE IT</h4>
-			
+			<h4>Taste It</h4>
 		</div>
 		
 		<div class="services-content">
 			<div class="box">
-				<img src="D:\my work\subdinner1.png"height="100%" width="100%">
+				<img src="images/subdinner1.png" alt="Starters">
 				<h3>STARTERS</h3>
-				<p>For a good time, call our starters hotline. Come for the pizza, stay for the fun! Our crust is crunchy, our sauce is savory, and our cheese is melty perfection The best starters since… forever! You can’t beat our crust. We literally can’t beat it – we only hand toss it. For the best starters, come to us! Think starters!</p>
+				<p>
+					For a good time, start with our appetizers. 
+					Crunchy, juicy, and full of flavor – perfect to kick off your meal 
+					and share with friends.
+				</p>
 			</div>
+
 			<div class="box">
-				<img src="D:\my work\subdinner2.jpg" height="100%" width="100%">
+				<img src="images/subdinner2.jpg" alt="Burgers">
 				<h3>BURGERS</h3>
-				<p>For a good time, call our burgers hotline. Come for the pizza, stay for the fun! Our crust is crunchy, our sauce is savory, and our cheese is melty perfection The best burgers since… forever! You can’t beat our crust. We literally can’t beat it – we only hand toss it. For the best burgers, come to us! Think pizza!</p>
+				<p>
+					Juicy patties, fresh veggies, and soft buns. 
+					Our burgers are stacked high and packed with flavor in every bite.
+				</p>
 			</div>
+
 			<div class="box">
-				<img src="D:\my work\subdinner3.jpg" height="100%" width="100%">
+				<img src="images/subdinner3.jpg" alt="Pizzas">
 				<h3>PIZZAS</h3>
-				<p>For a good time, call our pizza hotline. Come for the pizza, stay for the fun! Our crust is crunchy, our sauce is savory, and our cheese is melty perfection The best pizza since… forever! You can’t beat our crust. We literally can’t beat it – we only hand toss it. For the best pizza, come to us! Think pizza!</p>
+				<p>
+					Thin crust, cheesy toppings, and rich sauces. 
+					Our pizzas are baked to perfection for true pizza lovers.
+				</p>
 			</div>
 		</div>
 	</section>
-	<!---services--->
+
+	<!---specialities / platters--->
 	<section class="portfolia" id="portfolia">
 		<div class="main-text">
 			<h2>SPECIALITIES</h2>
-			<h4>Some Of My Distinguished Works</h4>
+			<h4>Some Of Our Signature Dishes</h4>
 		</div>
+
 		<div class="portfolia-content">
 			<div class="row">
-				<img src="D:\my work\pizza1.png" height="100%" width="100%">
+				<img src="images/pizza1.png" alt="Chicago-Style Deep Dish Pizza">
 				<div class="main-row">
 					<div class="row-text">
 						<h6>PIZZAS</h6>
 					</div>
 					<div class="row-icon">
-					<i class='bx bx-heart'></i>
+						<i class='bx bx-heart'></i>
 					</div>
 				</div>
 				<h3>Chicago-Style Deep Dish Pizza</h3>
 			</div>
+
 			<div class="row">
-				<img src="D:\my work\pizza2.png" height="100%" width="100%">
+				<img src="images/pizza2.png" alt="Pizza ai funghi">
 				<div class="main-row">
 					<div class="row-text">
 						<h6>PIZZAS</h6>
 					</div>
 					<div class="row-icon">
-					<i class='bx bx-heart'></i>
+						<i class='bx bx-heart'></i>
 					</div>
 				</div>
-				<h3>    Pizza ai funghi    </h3>
+				<h3>Pizza ai Funghi</h3>
 			</div>
+
 			<div class="row">
-				<img src="D:\my work\pizza3.png" height="100%" width="100%">
+				<img src="images/pizza3.png" alt="Pizza al taglio">
 				<div class="main-row">
 					<div class="row-text">
 						<h6>PIZZA</h6>
 					</div>
 					<div class="row-icon">
-					<i class='bx bx-heart'></i>
+						<i class='bx bx-heart'></i>
 					</div>
 				</div>
-				<h3>   Pizza al taglio    </h3>
+				<h3>Pizza al Taglio</h3>
 			</div>
+
 			<div class="row">
-				<img src="D:\my work\subdinner4.jpg"height="100%" width="100%">
+				<img src="images/subdinner4.jpg" alt="BLT Chicken Burgers">
 				<div class="main-row">
 					<div class="row-text">
 						<h6>BURGER</h6>
 					</div>
 					<div class="row-icon">
-					<i class='bx bx-heart'></i>
+						<i class='bx bx-heart'></i>
 					</div>
 				</div>
 				<h3>BLT Chicken Burgers</h3>
 			</div>
+
 			<div class="row">
-				<img src="D:\my work\subdinner2.jpg" height="100%" width="100%">
+				<img src="images/subdinner2.jpg" alt="Blue Cheese Chicken Burgers">
 				<div class="main-row">
 					<div class="row-text">
 						<h6>BURGER</h6>
 					</div>
 					<div class="row-icon">
-					<i class='bx bx-heart'></i>
+						<i class='bx bx-heart'></i>
 					</div>
 				</div>
-				<h3>Chicken Burgers with Caramelized Shallots and Blue Cheese</h3>
+				<h3>Chicken Burgers with Caramelized Shallots & Blue Cheese</h3>
 			</div>
+
 			<div class="row">
-				<img src="D:\my work\subdinner3.jpg" height="100%" width="100%">
+				<img src="images/subdinner3.jpg" alt="Crispy Cheddar Chicken Burgers">
 				<div class="main-row">
 					<div class="row-text">
 						<h6>BURGER</h6>
 					</div>
 					<div class="row-icon">
-					<i class='bx bx-heart'></i>
+						<i class='bx bx-heart'></i>
 					</div>
 				</div>
 				<h3>Chicken Burgers with Crispy Cheddar Cheese</h3>
 			</div>
 		</div>
 	</section>
+
 	<!----contact--->
 	<section class="contact" id="contact">
 		<div class="contact-text">
 			<h2>ORDER NOW</h2>
 			<h4>FOOD TASTERS</h4>
-			<p>Cuisines from different regions offer a wide array of flavors and culinary traditions. We will explore popular dishes from various cultures, highlighting their unique ingredients and preparation methods. </p>
+			<p>
+				Cuisines from different regions offer a wide array of flavors and culinary traditions. 
+				Explore our menu and enjoy dishes crafted with fresh ingredients and rich flavors.
+			</p>
 			<div class="contact-list">
-				<li><a href="#">B.LUCKY</a></li>
-				<li><a href="#">LUCKY@gmail.com</a></li>
-				<li><a href="#">0987654321</a></li>
+				<li><a href="#">B. LUCKY</a></li>
+				<li><a href="mailto:LUCKY@gmail.com">LUCKY@gmail.com</a></li>
+				<li><a href="tel:0987654321">0987654321</a></li>
 			</div>
 			<div class="contact-icons">
 				<a href="#"><i class='bx bxl-linkedin'></i></a>
-				<a href="#"><i class='bx bxl-facebook' ></i></a>
-				<a href="#"><i class='bx bxl-instagram' ></i></a>
-				<a href="#"><i class='bx bxl-twitter' ></i></a>
-				<a href="#"><i class='bx bxl-dribbble' ></i></a>
+				<a href="#"><i class='bx bxl-facebook'></i></a>
+				<a href="#"><i class='bx bxl-instagram'></i></a>
+				<a href="#"><i class='bx bxl-twitter'></i></a>
+				<a href="#"><i class='bx bxl-dribbble'></i></a>
 			</div>
 		</div>
 
 		<div class="contact-form">
-			<form action="">
-				<input type="" placeholder="Enter Your Name" required>
-				<input type="contact=number" placeholder="Enter Your contact-number" required>
-				<input type="" placeholder="Enter Your address" required>
-				<textarea name="" id="" cols="40" rows="10" placeholder="Enter Your address" required>
-				</textarea>
+			<form action="#">
+				<input type="text" placeholder="Enter Your Name" required>
+				<input type="tel" placeholder="Enter Your Contact Number" required>
+				<input type="text" placeholder="Enter Your Address" required>
+				<textarea cols="40" rows="10" placeholder="Enter Your Order Details" required></textarea>
 				<input type="submit" value="PLACE ORDER" class="send">
 			</form>
-			
 		</div>
 	</section>
+
 	<div class="last-text">
 		<p>Developed with love by LUCKY</p>
 	</div>
-		<!---scroll-top--->
-		<a href="#" class="top"><i class='bx bx-up-arrow-alt'></i></a>
 
-		<script src="https://unpkg.com/scrollreveal"></script>
+	<!---scroll-top--->
+	<a href="#home" class="top"><i class='bx bx-up-arrow-alt'></i></a>
 
-	 <!----custom js link---->
-      <script type="text/javascript" src="js/food.js"></script>
-       
+	<script src="https://unpkg.com/scrollreveal"></script>
 
+	<!----custom js link---->
+	<script type="text/javascript" src="food.js"></script>
 </body>
 </html>
-
